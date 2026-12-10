@@ -1,0 +1,15 @@
+{
+  "name": "polyharness-overview",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Multi-instrument live take-overview: per-lane independent stream assembly with early release.",
+  "scripts": {
+    "test": "node --test --test-reporter=spec \"test/**/*.test.mjs\"",
+    "gen:fixture": "node scripts/gen-fixture.mjs",
+    "bench": "node scripts/bench.mjs"
+  },
+  "engines": {
+    "node": ">=20.11"
+  }
+}
