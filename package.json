@@ -7,7 +7,10 @@
   "scripts": {
     "test": "node --test --test-reporter=spec \"test/**/*.test.mjs\"",
     "gen:fixture": "node scripts/gen-fixture.mjs",
-    "bench": "node scripts/bench.mjs"
+    "gen:practice": "node scripts/gen-practice-fixture.mjs",
+    "acceptance": "node scripts/acceptance.mjs",
+    "bench": "node scripts/bench.mjs",
+    "bench:practice": "node scripts/practice-bench.mjs"
   },
   "engines": {
     "node": ">=20.11"

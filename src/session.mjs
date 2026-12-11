@@ -13,12 +13,13 @@ import { LaneAssembler } from './lane.mjs';
 import { ProtocolError } from './protocol.mjs';
 
 export class OverviewSession {
-  constructor({ lanes, clock = () => performance.now(), onTake } = {}) {
+  constructor({ lanes, clock = () => performance.now(), onTake, onMark } = {}) {
     if (!lanes || lanes.length === 0) {
       throw new ProtocolError('session needs at least one lane', 'NO_LANES');
     }
     this.clock = clock;
     this.onTake = onTake;
+    this.onMark = onMark;
     this.lanes = new Map();
     for (const spec of lanes) {
       const id = spec.streamId >>> 0;
@@ -28,6 +29,8 @@ export class OverviewSession {
       this.lanes.set(id, new LaneAssembler(id, clock));
     }
     this.released = [];
+    // Every wrong-beat declaration decoded from any lane, in ingest order.
+    this.marks = [];
     this.droppedStale = 0;
     this.errors = [];
   }
@@ -43,6 +46,13 @@ export class OverviewSession {
     if (lane.errors.length !== 0) {
       this.errors.push(...lane.errors);
       lane.errors.length = 0;
+    }
+    if (lane.marks.length !== 0) {
+      for (const mark of lane.marks) {
+        this.marks.push(mark);
+        if (this.onMark !== undefined) this.onMark(mark);
+      }
+      lane.marks.length = 0;
     }
     this.droppedStale += lane.droppedStale;
     lane.droppedStale = 0;

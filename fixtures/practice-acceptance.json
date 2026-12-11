@@ -1,0 +1,1805 @@
+{
+  "format": "polyharness-practice-acceptance/v1",
+  "sourceRecordingSeed": 24301,
+  "session": {
+    "id": "practice-acceptance-30",
+    "lanes": [
+      {
+        "streamId": 17,
+        "name": "piano"
+      },
+      {
+        "streamId": 34,
+        "name": "cello"
+      },
+      {
+        "streamId": 51,
+        "name": "flute"
+      }
+    ],
+    "score": {
+      "measures": 64,
+      "beatsPerMeasure": 4,
+      "ticksPerBeat": 480
+    }
+  },
+  "manifest": {
+    "closedTakes": 9,
+    "protocolEvents": 65,
+    "markFrames": 34,
+    "confirmedMarks": 30,
+    "tentativeMarks": 4,
+    "collectiveSlots": 6,
+    "collectiveDeclarationRecords": 18,
+    "personalMarks": 12,
+    "expectedSegments": 18,
+    "expectedEnsembleSegments": 6,
+    "expectedPersonalSegments": 12,
+    "expectedDispatchOrders": 18
+  },
+  "declarations": [
+    {
+      "markId": 1,
+      "streamId": 17,
+      "lane": "piano",
+      "takeId": 36864,
+      "takeSeq": 0,
+      "measure": 2,
+      "beat": 0,
+      "status": "confirmed",
+      "statusCode": 1,
+      "slot": "E1/piano",
+      "collectiveSlot": "E1",
+      "collective": true
+    },
+    {
+      "markId": 2,
+      "streamId": 34,
+      "lane": "cello",
+      "takeId": 36868,
+      "takeSeq": 1,
+      "measure": 2,
+      "beat": 0,
+      "status": "confirmed",
+      "statusCode": 1,
+      "slot": "E1/cello",
+      "collectiveSlot": "E1",
+      "collective": true
+    },
+    {
+      "markId": 3,
+      "streamId": 51,
+      "lane": "flute",
+      "takeId": 36872,
+      "takeSeq": 2,
+      "measure": 2,
+      "beat": 0,
+      "status": "confirmed",
+      "statusCode": 1,
+      "slot": "E1/flute",
+      "collectiveSlot": "E1",
+      "collective": true
+    },
+    {
+      "markId": 4,
+      "streamId": 17,
+      "lane": "piano",
+      "takeId": 36865,
+      "takeSeq": 1,
+      "measure": 7,
+      "beat": 2,
+      "status": "confirmed",
+      "statusCode": 1,
+      "slot": "E2/piano",
+      "collectiveSlot": "E2",
+      "collective": true
+    },
+    {
+      "markId": 5,
+      "streamId": 34,
+      "lane": "cello",
+      "takeId": 36869,
+      "takeSeq": 2,
+      "measure": 7,
+      "beat": 2,
+      "status": "confirmed",
+      "statusCode": 1,
+      "slot": "E2/cello",
+      "collectiveSlot": "E2",
+      "collective": true
+    },
+    {
+      "markId": 6,
+      "streamId": 51,
+      "lane": "flute",
+      "takeId": 36870,
+      "takeSeq": 0,
+      "measure": 7,
+      "beat": 2,
+      "status": "confirmed",
+      "statusCode": 1,
+      "slot": "E2/flute",
+      "collectiveSlot": "E2",
+      "collective": true
+    },
+    {
+      "markId": 7,
+      "streamId": 17,
+      "lane": "piano",
+      "takeId": 36866,
+      "takeSeq": 2,
+      "measure": 13,
+      "beat": 1,
+      "status": "confirmed",
+      "statusCode": 1,
+      "slot": "E3/piano",
+      "collectiveSlot": "E3",
+      "collective": true
+    },
+    {
+      "markId": 8,
+      "streamId": 34,
+      "lane": "cello",
+      "takeId": 36867,
+      "takeSeq": 0,
+      "measure": 13,
+      "beat": 1,
+      "status": "confirmed",
+      "statusCode": 1,
+      "slot": "E3/cello",
+      "collectiveSlot": "E3",
+      "collective": true
+    },
+    {
+      "markId": 9,
+      "streamId": 51,
+      "lane": "flute",
+      "takeId": 36871,
+      "takeSeq": 1,
+      "measure": 13,
+      "beat": 1,
+      "status": "confirmed",
+      "statusCode": 1,
+      "slot": "E3/flute",
+      "collectiveSlot": "E3",
+      "collective": true
+    },
+    {
+      "markId": 10,
+      "streamId": 17,
+      "lane": "piano",
+      "takeId": 36864,
+      "takeSeq": 0,
+      "measure": 21,
+      "beat": 3,
+      "status": "confirmed",
+      "statusCode": 1,
+      "slot": "E4/piano",
+      "collectiveSlot": "E4",
+      "collective": true
+    },
+    {
+      "markId": 11,
+      "streamId": 34,
+      "lane": "cello",
+      "takeId": 36868,
+      "takeSeq": 1,
+      "measure": 21,
+      "beat": 3,
+      "status": "confirmed",
+      "statusCode": 1,
+      "slot": "E4/cello",
+      "collectiveSlot": "E4",
+      "collective": true
+    },
+    {
+      "markId": 12,
+      "streamId": 51,
+      "lane": "flute",
+      "takeId": 36872,
+      "takeSeq": 2,
+      "measure": 21,
+      "beat": 3,
+      "status": "confirmed",
+      "statusCode": 1,
+      "slot": "E4/flute",
+      "collectiveSlot": "E4",
+      "collective": true
+    },
+    {
+      "markId": 13,
+      "streamId": 17,
+      "lane": "piano",
+      "takeId": 36865,
+      "takeSeq": 1,
+      "measure": 33,
+      "beat": 0,
+      "status": "confirmed",
+      "statusCode": 1,
+      "slot": "E5/piano",
+      "collectiveSlot": "E5",
+      "collective": true
+    },
+    {
+      "markId": 14,
+      "streamId": 34,
+      "lane": "cello",
+      "takeId": 36869,
+      "takeSeq": 2,
+      "measure": 33,
+      "beat": 0,
+      "status": "confirmed",
+      "statusCode": 1,
+      "slot": "E5/cello",
+      "collectiveSlot": "E5",
+      "collective": true
+    },
+    {
+      "markId": 15,
+      "streamId": 51,
+      "lane": "flute",
+      "takeId": 36870,
+      "takeSeq": 0,
+      "measure": 33,
+      "beat": 0,
+      "status": "confirmed",
+      "statusCode": 1,
+      "slot": "E5/flute",
+      "collectiveSlot": "E5",
+      "collective": true
+    },
+    {
+      "markId": 16,
+      "streamId": 17,
+      "lane": "piano",
+      "takeId": 36866,
+      "takeSeq": 2,
+      "measure": 47,
+      "beat": 2,
+      "status": "confirmed",
+      "statusCode": 1,
+      "slot": "E6/piano",
+      "collectiveSlot": "E6",
+      "collective": true
+    },
+    {
+      "markId": 17,
+      "streamId": 34,
+      "lane": "cello",
+      "takeId": 36867,
+      "takeSeq": 0,
+      "measure": 47,
+      "beat": 2,
+      "status": "confirmed",
+      "statusCode": 1,
+      "slot": "E6/cello",
+      "collectiveSlot": "E6",
+      "collective": true
+    },
+    {
+      "markId": 18,
+      "streamId": 51,
+      "lane": "flute",
+      "takeId": 36871,
+      "takeSeq": 1,
+      "measure": 47,
+      "beat": 2,
+      "status": "confirmed",
+      "statusCode": 1,
+      "slot": "E6/flute",
+      "collectiveSlot": "E6",
+      "collective": true
+    },
+    {
+      "markId": 19,
+      "streamId": 17,
+      "lane": "piano",
+      "takeId": 36864,
+      "takeSeq": 0,
+      "measure": 3,
+      "beat": 1,
+      "status": "confirmed",
+      "statusCode": 1,
+      "slot": "P1",
+      "collective": false
+    },
+    {
+      "markId": 20,
+      "streamId": 17,
+      "lane": "piano",
+      "takeId": 36865,
+      "takeSeq": 1,
+      "measure": 9,
+      "beat": 0,
+      "status": "confirmed",
+      "statusCode": 1,
+      "slot": "P2",
+      "collective": false
+    },
+    {
+      "markId": 21,
+      "streamId": 17,
+      "lane": "piano",
+      "takeId": 36866,
+      "takeSeq": 2,
+      "measure": 16,
+      "beat": 2,
+      "status": "confirmed",
+      "statusCode": 1,
+      "slot": "P3",
+      "collective": false
+    },
+    {
+      "markId": 22,
+      "streamId": 17,
+      "lane": "piano",
+      "takeId": 36864,
+      "takeSeq": 0,
+      "measure": 24,
+      "beat": 1,
+      "status": "confirmed",
+      "statusCode": 1,
+      "slot": "P4",
+      "collective": false
+    },
+    {
+      "markId": 23,
+      "streamId": 17,
+      "lane": "piano",
+      "takeId": 36865,
+      "takeSeq": 1,
+      "measure": 38,
+      "beat": 3,
+      "status": "confirmed",
+      "statusCode": 1,
+      "slot": "P5",
+      "collective": false
+    },
+    {
+      "markId": 24,
+      "streamId": 17,
+      "lane": "piano",
+      "takeId": 36866,
+      "takeSeq": 2,
+      "measure": 55,
+      "beat": 0,
+      "status": "confirmed",
+      "statusCode": 1,
+      "slot": "P6",
+      "collective": false
+    },
+    {
+      "markId": 25,
+      "streamId": 34,
+      "lane": "cello",
+      "takeId": 36868,
+      "takeSeq": 1,
+      "measure": 5,
+      "beat": 3,
+      "status": "confirmed",
+      "statusCode": 1,
+      "slot": "P7",
+      "collective": false
+    },
+    {
+      "markId": 26,
+      "streamId": 34,
+      "lane": "cello",
+      "takeId": 36869,
+      "takeSeq": 2,
+      "measure": 18,
+      "beat": 0,
+      "status": "confirmed",
+      "statusCode": 1,
+      "slot": "P8",
+      "collective": false
+    },
+    {
+      "markId": 27,
+      "streamId": 34,
+      "lane": "cello",
+      "takeId": 36867,
+      "takeSeq": 0,
+      "measure": 42,
+      "beat": 1,
+      "status": "confirmed",
+      "statusCode": 1,
+      "slot": "P9",
+      "collective": false
+    },
+    {
+      "markId": 28,
+      "streamId": 51,
+      "lane": "flute",
+      "takeId": 36872,
+      "takeSeq": 2,
+      "measure": 11,
+      "beat": 2,
+      "status": "confirmed",
+      "statusCode": 1,
+      "slot": "P10",
+      "collective": false
+    },
+    {
+      "markId": 29,
+      "streamId": 51,
+      "lane": "flute",
+      "takeId": 36870,
+      "takeSeq": 0,
+      "measure": 29,
+      "beat": 1,
+      "status": "confirmed",
+      "statusCode": 1,
+      "slot": "P11",
+      "collective": false
+    },
+    {
+      "markId": 30,
+      "streamId": 51,
+      "lane": "flute",
+      "takeId": 36871,
+      "takeSeq": 1,
+      "measure": 58,
+      "beat": 3,
+      "status": "confirmed",
+      "statusCode": 1,
+      "slot": "P12",
+      "collective": false
+    },
+    {
+      "markId": 31,
+      "streamId": 17,
+      "lane": "piano",
+      "takeId": 36864,
+      "takeSeq": 0,
+      "measure": 2,
+      "beat": 0,
+      "status": "tentative",
+      "statusCode": 2,
+      "slot": "T1"
+    },
+    {
+      "markId": 32,
+      "streamId": 34,
+      "lane": "cello",
+      "takeId": 36868,
+      "takeSeq": 1,
+      "measure": 60,
+      "beat": 0,
+      "status": "tentative",
+      "statusCode": 2,
+      "slot": "T2"
+    },
+    {
+      "markId": 33,
+      "streamId": 51,
+      "lane": "flute",
+      "takeId": 36872,
+      "takeSeq": 2,
+      "measure": 61,
+      "beat": 2,
+      "status": "tentative",
+      "statusCode": 2,
+      "slot": "T3"
+    },
+    {
+      "markId": 34,
+      "streamId": 17,
+      "lane": "piano",
+      "takeId": 36865,
+      "takeSeq": 1,
+      "measure": 62,
+      "beat": 1,
+      "status": "tentative",
+      "statusCode": 2,
+      "slot": "T4"
+    }
+  ],
+  "markEvents": [
+    {
+      "markId": 1,
+      "streamId": 17,
+      "type": "mark",
+      "slot": "E1/piano",
+      "bytes": "UAEEABEAAAAAkAAAAAAAAAAAAAAWAAAAAQAAAACQAAAAAAAAAgAAAAAAAQAAAA=="
+    },
+    {
+      "markId": 2,
+      "streamId": 34,
+      "type": "mark",
+      "slot": "E1/cello",
+      "bytes": "UAEEACIAAAAEkAAAAQAAAAAAAAAWAAAAAgAAAASQAAABAAAAAgAAAAAAAQAAAA=="
+    },
+    {
+      "markId": 3,
+      "streamId": 51,
+      "type": "mark",
+      "slot": "E1/flute",
+      "bytes": "UAEEADMAAAAIkAAAAgAAAAAAAAAWAAAAAwAAAAiQAAACAAAAAgAAAAAAAQAAAA=="
+    },
+    {
+      "markId": 4,
+      "streamId": 17,
+      "type": "mark",
+      "slot": "E2/piano",
+      "bytes": "UAEEABEAAAABkAAAAQAAAAAAAAAWAAAABAAAAAGQAAABAAAABwAAAAIAAQAAAA=="
+    },
+    {
+      "markId": 5,
+      "streamId": 34,
+      "type": "mark",
+      "slot": "E2/cello",
+      "bytes": "UAEEACIAAAAFkAAAAgAAAAAAAAAWAAAABQAAAAWQAAACAAAABwAAAAIAAQAAAA=="
+    },
+    {
+      "markId": 6,
+      "streamId": 51,
+      "type": "mark",
+      "slot": "E2/flute",
+      "bytes": "UAEEADMAAAAGkAAAAAAAAAAAAAAWAAAABgAAAAaQAAAAAAAABwAAAAIAAQAAAA=="
+    },
+    {
+      "markId": 7,
+      "streamId": 17,
+      "type": "mark",
+      "slot": "E3/piano",
+      "bytes": "UAEEABEAAAACkAAAAgAAAAAAAAAWAAAABwAAAAKQAAACAAAADQAAAAEAAQAAAA=="
+    },
+    {
+      "markId": 8,
+      "streamId": 34,
+      "type": "mark",
+      "slot": "E3/cello",
+      "bytes": "UAEEACIAAAADkAAAAAAAAAAAAAAWAAAACAAAAAOQAAAAAAAADQAAAAEAAQAAAA=="
+    },
+    {
+      "markId": 9,
+      "streamId": 51,
+      "type": "mark",
+      "slot": "E3/flute",
+      "bytes": "UAEEADMAAAAHkAAAAQAAAAAAAAAWAAAACQAAAAeQAAABAAAADQAAAAEAAQAAAA=="
+    },
+    {
+      "markId": 10,
+      "streamId": 17,
+      "type": "mark",
+      "slot": "E4/piano",
+      "bytes": "UAEEABEAAAAAkAAAAAAAAAAAAAAWAAAACgAAAACQAAAAAAAAFQAAAAMAAQAAAA=="
+    },
+    {
+      "markId": 11,
+      "streamId": 34,
+      "type": "mark",
+      "slot": "E4/cello",
+      "bytes": "UAEEACIAAAAEkAAAAQAAAAAAAAAWAAAACwAAAASQAAABAAAAFQAAAAMAAQAAAA=="
+    },
+    {
+      "markId": 12,
+      "streamId": 51,
+      "type": "mark",
+      "slot": "E4/flute",
+      "bytes": "UAEEADMAAAAIkAAAAgAAAAAAAAAWAAAADAAAAAiQAAACAAAAFQAAAAMAAQAAAA=="
+    },
+    {
+      "markId": 13,
+      "streamId": 17,
+      "type": "mark",
+      "slot": "E5/piano",
+      "bytes": "UAEEABEAAAABkAAAAQAAAAAAAAAWAAAADQAAAAGQAAABAAAAIQAAAAAAAQAAAA=="
+    },
+    {
+      "markId": 14,
+      "streamId": 34,
+      "type": "mark",
+      "slot": "E5/cello",
+      "bytes": "UAEEACIAAAAFkAAAAgAAAAAAAAAWAAAADgAAAAWQAAACAAAAIQAAAAAAAQAAAA=="
+    },
+    {
+      "markId": 15,
+      "streamId": 51,
+      "type": "mark",
+      "slot": "E5/flute",
+      "bytes": "UAEEADMAAAAGkAAAAAAAAAAAAAAWAAAADwAAAAaQAAAAAAAAIQAAAAAAAQAAAA=="
+    },
+    {
+      "markId": 16,
+      "streamId": 17,
+      "type": "mark",
+      "slot": "E6/piano",
+      "bytes": "UAEEABEAAAACkAAAAgAAAAAAAAAWAAAAEAAAAAKQAAACAAAALwAAAAIAAQAAAA=="
+    },
+    {
+      "markId": 17,
+      "streamId": 34,
+      "type": "mark",
+      "slot": "E6/cello",
+      "bytes": "UAEEACIAAAADkAAAAAAAAAAAAAAWAAAAEQAAAAOQAAAAAAAALwAAAAIAAQAAAA=="
+    },
+    {
+      "markId": 18,
+      "streamId": 51,
+      "type": "mark",
+      "slot": "E6/flute",
+      "bytes": "UAEEADMAAAAHkAAAAQAAAAAAAAAWAAAAEgAAAAeQAAABAAAALwAAAAIAAQAAAA=="
+    },
+    {
+      "markId": 19,
+      "streamId": 17,
+      "type": "mark",
+      "slot": "P1",
+      "bytes": "UAEEABEAAAAAkAAAAAAAAAAAAAAWAAAAEwAAAACQAAAAAAAAAwAAAAEAAQAAAA=="
+    },
+    {
+      "markId": 20,
+      "streamId": 17,
+      "type": "mark",
+      "slot": "P2",
+      "bytes": "UAEEABEAAAABkAAAAQAAAAAAAAAWAAAAFAAAAAGQAAABAAAACQAAAAAAAQAAAA=="
+    },
+    {
+      "markId": 21,
+      "streamId": 17,
+      "type": "mark",
+      "slot": "P3",
+      "bytes": "UAEEABEAAAACkAAAAgAAAAAAAAAWAAAAFQAAAAKQAAACAAAAEAAAAAIAAQAAAA=="
+    },
+    {
+      "markId": 22,
+      "streamId": 17,
+      "type": "mark",
+      "slot": "P4",
+      "bytes": "UAEEABEAAAAAkAAAAAAAAAAAAAAWAAAAFgAAAACQAAAAAAAAGAAAAAEAAQAAAA=="
+    },
+    {
+      "markId": 23,
+      "streamId": 17,
+      "type": "mark",
+      "slot": "P5",
+      "bytes": "UAEEABEAAAABkAAAAQAAAAAAAAAWAAAAFwAAAAGQAAABAAAAJgAAAAMAAQAAAA=="
+    },
+    {
+      "markId": 24,
+      "streamId": 17,
+      "type": "mark",
+      "slot": "P6",
+      "bytes": "UAEEABEAAAACkAAAAgAAAAAAAAAWAAAAGAAAAAKQAAACAAAANwAAAAAAAQAAAA=="
+    },
+    {
+      "markId": 25,
+      "streamId": 34,
+      "type": "mark",
+      "slot": "P7",
+      "bytes": "UAEEACIAAAAEkAAAAQAAAAAAAAAWAAAAGQAAAASQAAABAAAABQAAAAMAAQAAAA=="
+    },
+    {
+      "markId": 26,
+      "streamId": 34,
+      "type": "mark",
+      "slot": "P8",
+      "bytes": "UAEEACIAAAAFkAAAAgAAAAAAAAAWAAAAGgAAAAWQAAACAAAAEgAAAAAAAQAAAA=="
+    },
+    {
+      "markId": 27,
+      "streamId": 34,
+      "type": "mark",
+      "slot": "P9",
+      "bytes": "UAEEACIAAAADkAAAAAAAAAAAAAAWAAAAGwAAAAOQAAAAAAAAKgAAAAEAAQAAAA=="
+    },
+    {
+      "markId": 28,
+      "streamId": 51,
+      "type": "mark",
+      "slot": "P10",
+      "bytes": "UAEEADMAAAAIkAAAAgAAAAAAAAAWAAAAHAAAAAiQAAACAAAACwAAAAIAAQAAAA=="
+    },
+    {
+      "markId": 29,
+      "streamId": 51,
+      "type": "mark",
+      "slot": "P11",
+      "bytes": "UAEEADMAAAAGkAAAAAAAAAAAAAAWAAAAHQAAAAaQAAAAAAAAHQAAAAEAAQAAAA=="
+    },
+    {
+      "markId": 30,
+      "streamId": 51,
+      "type": "mark",
+      "slot": "P12",
+      "bytes": "UAEEADMAAAAHkAAAAQAAAAAAAAAWAAAAHgAAAAeQAAABAAAAOgAAAAMAAQAAAA=="
+    },
+    {
+      "markId": 31,
+      "streamId": 17,
+      "type": "mark",
+      "slot": "T1",
+      "bytes": "UAEEABEAAAAAkAAAAAAAAAAAAAAWAAAAHwAAAACQAAAAAAAAAgAAAAAAAgAAAA=="
+    },
+    {
+      "markId": 32,
+      "streamId": 34,
+      "type": "mark",
+      "slot": "T2",
+      "bytes": "UAEEACIAAAAEkAAAAQAAAAAAAAAWAAAAIAAAAASQAAABAAAAPAAAAAAAAgAAAA=="
+    },
+    {
+      "markId": 33,
+      "streamId": 51,
+      "type": "mark",
+      "slot": "T3",
+      "bytes": "UAEEADMAAAAIkAAAAgAAAAAAAAAWAAAAIQAAAAiQAAACAAAAPQAAAAIAAgAAAA=="
+    },
+    {
+      "markId": 34,
+      "streamId": 17,
+      "type": "mark",
+      "slot": "T4",
+      "bytes": "UAEEABEAAAABkAAAAQAAAAAAAAAWAAAAIgAAAAGQAAABAAAAPgAAAAEAAgAAAA=="
+    }
+  ],
+  "expected": {
+    "order": [
+      {
+        "id": "practice:m2:b0",
+        "slotKey": "m2:b0",
+        "measure": 2,
+        "beat": 0,
+        "kind": "ensemble",
+        "laneIds": [
+          17,
+          34,
+          51
+        ],
+        "markIds": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "id": "practice:m3:b1",
+        "slotKey": "m3:b1",
+        "measure": 3,
+        "beat": 1,
+        "kind": "personal",
+        "laneIds": [
+          17
+        ],
+        "markIds": [
+          19
+        ]
+      },
+      {
+        "id": "practice:m5:b3",
+        "slotKey": "m5:b3",
+        "measure": 5,
+        "beat": 3,
+        "kind": "personal",
+        "laneIds": [
+          34
+        ],
+        "markIds": [
+          25
+        ]
+      },
+      {
+        "id": "practice:m7:b2",
+        "slotKey": "m7:b2",
+        "measure": 7,
+        "beat": 2,
+        "kind": "ensemble",
+        "laneIds": [
+          17,
+          34,
+          51
+        ],
+        "markIds": [
+          4,
+          5,
+          6
+        ]
+      },
+      {
+        "id": "practice:m9:b0",
+        "slotKey": "m9:b0",
+        "measure": 9,
+        "beat": 0,
+        "kind": "personal",
+        "laneIds": [
+          17
+        ],
+        "markIds": [
+          20
+        ]
+      },
+      {
+        "id": "practice:m11:b2",
+        "slotKey": "m11:b2",
+        "measure": 11,
+        "beat": 2,
+        "kind": "personal",
+        "laneIds": [
+          51
+        ],
+        "markIds": [
+          28
+        ]
+      },
+      {
+        "id": "practice:m13:b1",
+        "slotKey": "m13:b1",
+        "measure": 13,
+        "beat": 1,
+        "kind": "ensemble",
+        "laneIds": [
+          17,
+          34,
+          51
+        ],
+        "markIds": [
+          7,
+          8,
+          9
+        ]
+      },
+      {
+        "id": "practice:m16:b2",
+        "slotKey": "m16:b2",
+        "measure": 16,
+        "beat": 2,
+        "kind": "personal",
+        "laneIds": [
+          17
+        ],
+        "markIds": [
+          21
+        ]
+      },
+      {
+        "id": "practice:m18:b0",
+        "slotKey": "m18:b0",
+        "measure": 18,
+        "beat": 0,
+        "kind": "personal",
+        "laneIds": [
+          34
+        ],
+        "markIds": [
+          26
+        ]
+      },
+      {
+        "id": "practice:m21:b3",
+        "slotKey": "m21:b3",
+        "measure": 21,
+        "beat": 3,
+        "kind": "ensemble",
+        "laneIds": [
+          17,
+          34,
+          51
+        ],
+        "markIds": [
+          10,
+          11,
+          12
+        ]
+      },
+      {
+        "id": "practice:m24:b1",
+        "slotKey": "m24:b1",
+        "measure": 24,
+        "beat": 1,
+        "kind": "personal",
+        "laneIds": [
+          17
+        ],
+        "markIds": [
+          22
+        ]
+      },
+      {
+        "id": "practice:m29:b1",
+        "slotKey": "m29:b1",
+        "measure": 29,
+        "beat": 1,
+        "kind": "personal",
+        "laneIds": [
+          51
+        ],
+        "markIds": [
+          29
+        ]
+      },
+      {
+        "id": "practice:m33:b0",
+        "slotKey": "m33:b0",
+        "measure": 33,
+        "beat": 0,
+        "kind": "ensemble",
+        "laneIds": [
+          17,
+          34,
+          51
+        ],
+        "markIds": [
+          13,
+          14,
+          15
+        ]
+      },
+      {
+        "id": "practice:m38:b3",
+        "slotKey": "m38:b3",
+        "measure": 38,
+        "beat": 3,
+        "kind": "personal",
+        "laneIds": [
+          17
+        ],
+        "markIds": [
+          23
+        ]
+      },
+      {
+        "id": "practice:m42:b1",
+        "slotKey": "m42:b1",
+        "measure": 42,
+        "beat": 1,
+        "kind": "personal",
+        "laneIds": [
+          34
+        ],
+        "markIds": [
+          27
+        ]
+      },
+      {
+        "id": "practice:m47:b2",
+        "slotKey": "m47:b2",
+        "measure": 47,
+        "beat": 2,
+        "kind": "ensemble",
+        "laneIds": [
+          17,
+          34,
+          51
+        ],
+        "markIds": [
+          16,
+          17,
+          18
+        ]
+      },
+      {
+        "id": "practice:m55:b0",
+        "slotKey": "m55:b0",
+        "measure": 55,
+        "beat": 0,
+        "kind": "personal",
+        "laneIds": [
+          17
+        ],
+        "markIds": [
+          24
+        ]
+      },
+      {
+        "id": "practice:m58:b3",
+        "slotKey": "m58:b3",
+        "measure": 58,
+        "beat": 3,
+        "kind": "personal",
+        "laneIds": [
+          51
+        ],
+        "markIds": [
+          30
+        ]
+      }
+    ]
+  },
+  "recording": {
+    "seed": 24301,
+    "streams": [
+      {
+        "streamId": 17,
+        "name": "piano"
+      },
+      {
+        "streamId": 34,
+        "name": "cello"
+      },
+      {
+        "streamId": 51,
+        "name": "flute"
+      }
+    ],
+    "noteEncoding": "pitch:u8,velocity:u8,startDelta:u16,durationTicks:u16",
+    "endFragmentCount": 3,
+    "staleTail": {
+      "takeSeq": 1,
+      "nextTakeSeq": 2,
+      "description": "take 1 fragment arrives while take 2 is missing its own fragment; must complete take 1 only, never take 2"
+    },
+    "takes": [
+      {
+        "streamId": 17,
+        "takeId": 36864,
+        "takeSeq": 0,
+        "totalFrames": 3,
+        "noteCount": 6,
+        "bodyBytes": 36,
+        "notes": [
+          {
+            "pitch": 81,
+            "velocity": 47,
+            "startTick": 11,
+            "durationTicks": 78
+          },
+          {
+            "pitch": 51,
+            "velocity": 61,
+            "startTick": 55,
+            "durationTicks": 110
+          },
+          {
+            "pitch": 83,
+            "velocity": 71,
+            "startTick": 82,
+            "durationTicks": 131
+          },
+          {
+            "pitch": 50,
+            "velocity": 78,
+            "startTick": 111,
+            "durationTicks": 161
+          },
+          {
+            "pitch": 44,
+            "velocity": 56,
+            "startTick": 162,
+            "durationTicks": 71
+          },
+          {
+            "pitch": 38,
+            "velocity": 60,
+            "startTick": 186,
+            "durationTicks": 20
+          }
+        ]
+      },
+      {
+        "streamId": 17,
+        "takeId": 36865,
+        "takeSeq": 1,
+        "totalFrames": 2,
+        "noteCount": 7,
+        "bodyBytes": 42,
+        "notes": [
+          {
+            "pitch": 70,
+            "velocity": 46,
+            "startTick": 0,
+            "durationTicks": 139
+          },
+          {
+            "pitch": 70,
+            "velocity": 83,
+            "startTick": 58,
+            "durationTicks": 47
+          },
+          {
+            "pitch": 74,
+            "velocity": 50,
+            "startTick": 113,
+            "durationTicks": 27
+          },
+          {
+            "pitch": 63,
+            "velocity": 84,
+            "startTick": 132,
+            "durationTicks": 124
+          },
+          {
+            "pitch": 69,
+            "velocity": 109,
+            "startTick": 170,
+            "durationTicks": 31
+          },
+          {
+            "pitch": 54,
+            "velocity": 110,
+            "startTick": 183,
+            "durationTicks": 129
+          },
+          {
+            "pitch": 68,
+            "velocity": 70,
+            "startTick": 192,
+            "durationTicks": 23
+          }
+        ]
+      },
+      {
+        "streamId": 17,
+        "takeId": 36866,
+        "takeSeq": 2,
+        "totalFrames": 4,
+        "noteCount": 5,
+        "bodyBytes": 30,
+        "notes": [
+          {
+            "pitch": 78,
+            "velocity": 95,
+            "startTick": 14,
+            "durationTicks": 118
+          },
+          {
+            "pitch": 57,
+            "velocity": 67,
+            "startTick": 59,
+            "durationTicks": 77
+          },
+          {
+            "pitch": 83,
+            "velocity": 59,
+            "startTick": 107,
+            "durationTicks": 100
+          },
+          {
+            "pitch": 50,
+            "velocity": 68,
+            "startTick": 167,
+            "durationTicks": 54
+          },
+          {
+            "pitch": 38,
+            "velocity": 83,
+            "startTick": 205,
+            "durationTicks": 68
+          }
+        ]
+      },
+      {
+        "streamId": 34,
+        "takeId": 36867,
+        "takeSeq": 0,
+        "totalFrames": 2,
+        "noteCount": 2,
+        "bodyBytes": 12,
+        "notes": [
+          {
+            "pitch": 42,
+            "velocity": 99,
+            "startTick": 21,
+            "durationTicks": 26
+          },
+          {
+            "pitch": 81,
+            "velocity": 114,
+            "startTick": 47,
+            "durationTicks": 83
+          }
+        ]
+      },
+      {
+        "streamId": 34,
+        "takeId": 36868,
+        "takeSeq": 1,
+        "totalFrames": 4,
+        "noteCount": 5,
+        "bodyBytes": 30,
+        "notes": [
+          {
+            "pitch": 81,
+            "velocity": 69,
+            "startTick": 27,
+            "durationTicks": 166
+          },
+          {
+            "pitch": 50,
+            "velocity": 115,
+            "startTick": 62,
+            "durationTicks": 53
+          },
+          {
+            "pitch": 77,
+            "velocity": 53,
+            "startTick": 117,
+            "durationTicks": 165
+          },
+          {
+            "pitch": 51,
+            "velocity": 101,
+            "startTick": 146,
+            "durationTicks": 166
+          },
+          {
+            "pitch": 72,
+            "velocity": 65,
+            "startTick": 157,
+            "durationTicks": 162
+          }
+        ]
+      },
+      {
+        "streamId": 34,
+        "takeId": 36869,
+        "takeSeq": 2,
+        "totalFrames": 2,
+        "noteCount": 4,
+        "bodyBytes": 24,
+        "notes": [
+          {
+            "pitch": 65,
+            "velocity": 70,
+            "startTick": 13,
+            "durationTicks": 74
+          },
+          {
+            "pitch": 53,
+            "velocity": 59,
+            "startTick": 23,
+            "durationTicks": 172
+          },
+          {
+            "pitch": 71,
+            "velocity": 63,
+            "startTick": 85,
+            "durationTicks": 100
+          },
+          {
+            "pitch": 80,
+            "velocity": 104,
+            "startTick": 93,
+            "durationTicks": 110
+          }
+        ]
+      },
+      {
+        "streamId": 51,
+        "takeId": 36870,
+        "takeSeq": 0,
+        "totalFrames": 4,
+        "noteCount": 9,
+        "bodyBytes": 54,
+        "notes": [
+          {
+            "pitch": 73,
+            "velocity": 90,
+            "startTick": 21,
+            "durationTicks": 80
+          },
+          {
+            "pitch": 41,
+            "velocity": 87,
+            "startTick": 49,
+            "durationTicks": 33
+          },
+          {
+            "pitch": 60,
+            "velocity": 81,
+            "startTick": 105,
+            "durationTicks": 67
+          },
+          {
+            "pitch": 46,
+            "velocity": 67,
+            "startTick": 151,
+            "durationTicks": 28
+          },
+          {
+            "pitch": 68,
+            "velocity": 61,
+            "startTick": 204,
+            "durationTicks": 165
+          },
+          {
+            "pitch": 79,
+            "velocity": 80,
+            "startTick": 231,
+            "durationTicks": 172
+          },
+          {
+            "pitch": 73,
+            "velocity": 118,
+            "startTick": 282,
+            "durationTicks": 185
+          },
+          {
+            "pitch": 57,
+            "velocity": 98,
+            "startTick": 333,
+            "durationTicks": 66
+          },
+          {
+            "pitch": 53,
+            "velocity": 61,
+            "startTick": 396,
+            "durationTicks": 80
+          }
+        ]
+      },
+      {
+        "streamId": 51,
+        "takeId": 36871,
+        "takeSeq": 1,
+        "totalFrames": 4,
+        "noteCount": 4,
+        "bodyBytes": 24,
+        "notes": [
+          {
+            "pitch": 37,
+            "velocity": 88,
+            "startTick": 11,
+            "durationTicks": 14
+          },
+          {
+            "pitch": 73,
+            "velocity": 68,
+            "startTick": 64,
+            "durationTicks": 150
+          },
+          {
+            "pitch": 65,
+            "velocity": 117,
+            "startTick": 118,
+            "durationTicks": 115
+          },
+          {
+            "pitch": 51,
+            "velocity": 95,
+            "startTick": 172,
+            "durationTicks": 107
+          }
+        ]
+      },
+      {
+        "streamId": 51,
+        "takeId": 36872,
+        "takeSeq": 2,
+        "totalFrames": 4,
+        "noteCount": 9,
+        "bodyBytes": 54,
+        "notes": [
+          {
+            "pitch": 49,
+            "velocity": 66,
+            "startTick": 7,
+            "durationTicks": 74
+          },
+          {
+            "pitch": 61,
+            "velocity": 125,
+            "startTick": 56,
+            "durationTicks": 188
+          },
+          {
+            "pitch": 53,
+            "velocity": 95,
+            "startTick": 107,
+            "durationTicks": 60
+          },
+          {
+            "pitch": 79,
+            "velocity": 88,
+            "startTick": 121,
+            "durationTicks": 89
+          },
+          {
+            "pitch": 69,
+            "velocity": 82,
+            "startTick": 162,
+            "durationTicks": 158
+          },
+          {
+            "pitch": 42,
+            "velocity": 82,
+            "startTick": 200,
+            "durationTicks": 22
+          },
+          {
+            "pitch": 79,
+            "velocity": 66,
+            "startTick": 227,
+            "durationTicks": 131
+          },
+          {
+            "pitch": 66,
+            "velocity": 104,
+            "startTick": 260,
+            "durationTicks": 71
+          },
+          {
+            "pitch": 42,
+            "velocity": 124,
+            "startTick": 319,
+            "durationTicks": 21
+          }
+        ]
+      }
+    ],
+    "events": [
+      {
+        "streamId": 17,
+        "type": "start",
+        "bytes": "UAEBABEAAAAAkAAAAAAAAAMABgAkAAAA"
+      },
+      {
+        "streamId": 34,
+        "type": "start",
+        "bytes": "UAEBACIAAAADkAAAAAAAAAIAAgAMAAAA"
+      },
+      {
+        "streamId": 51,
+        "type": "start",
+        "bytes": "UAEBADMAAAAGkAAAAAAAAAQACQA2AAAA"
+      },
+      {
+        "streamId": 17,
+        "type": "end",
+        "fragmentIndex": 1,
+        "bytes": "UAEDABEAAAAAkAAAAAAAAAEAAwD4HfND"
+      },
+      {
+        "streamId": 34,
+        "type": "end",
+        "fragmentIndex": 1,
+        "bytes": "UAEDACIAAAADkAAAAAAAAAEAAwCq1SjT"
+      },
+      {
+        "streamId": 51,
+        "type": "data",
+        "frameSeq": 3,
+        "bytes": "UAECADMAAAAGkAAAAAAAAAMAAAAgAAAAHABEPTUApQBPUBsArABJdjMAuQA5YjMAQgA1PT8AUAA="
+      },
+      {
+        "streamId": 17,
+        "type": "data",
+        "frameSeq": 0,
+        "bytes": "UAECABEAAAAAkAAAAAAAAAAAAAASAAAAUS8LAE4AMz0sAG4AU0cbAIMA"
+      },
+      {
+        "streamId": 34,
+        "type": "data",
+        "frameSeq": 1,
+        "bytes": "UAECACIAAAADkAAAAAAAAAEAAAAJAAAAABoAUXIaAFMA"
+      },
+      {
+        "streamId": 51,
+        "type": "data",
+        "frameSeq": 1,
+        "bytes": "UAECADMAAAAGkAAAAAAAAAEAAAAGAAAAUAApVxwA"
+      },
+      {
+        "streamId": 17,
+        "type": "end",
+        "fragmentIndex": 0,
+        "bytes": "UAEDABEAAAAAkAAAAAAAAAAAAwA21ftw"
+      },
+      {
+        "streamId": 34,
+        "type": "end",
+        "fragmentIndex": 2,
+        "bytes": "UAEDACIAAAADkAAAAAAAAAIAAwACAAIA"
+      },
+      {
+        "streamId": 51,
+        "type": "end",
+        "fragmentIndex": 2,
+        "bytes": "UAEDADMAAAAGkAAAAAAAAAIAAwAEAAkA"
+      },
+      {
+        "streamId": 17,
+        "type": "data",
+        "frameSeq": 2,
+        "bytes": "UAECABEAAAAAkAAAAAAAAAIAAAANAAAAACw4MwBHACY8GAAUAA=="
+      },
+      {
+        "streamId": 34,
+        "type": "end",
+        "fragmentIndex": 0,
+        "bytes": "UAEDACIAAAADkAAAAAAAAAAAAwCpGxRO"
+      },
+      {
+        "streamId": 51,
+        "type": "end",
+        "fragmentIndex": 0,
+        "bytes": "UAEDADMAAAAGkAAAAAAAAAAAAwCtbniF"
+      },
+      {
+        "streamId": 17,
+        "type": "end",
+        "fragmentIndex": 2,
+        "bytes": "UAEDABEAAAAAkAAAAAAAAAIAAwADAAYA"
+      },
+      {
+        "streamId": 34,
+        "type": "data",
+        "frameSeq": 0,
+        "bytes": "UAECACIAAAADkAAAAAAAAAAAAAADAAAAKmMV"
+      },
+      {
+        "streamId": 51,
+        "type": "data",
+        "frameSeq": 0,
+        "bytes": "UAECADMAAAAGkAAAAAAAAAAAAAAEAAAASVoVAA=="
+      },
+      {
+        "streamId": 17,
+        "type": "data",
+        "frameSeq": 1,
+        "bytes": "UAECABEAAAAAkAAAAAAAAAEAAAAFAAAAMk4dAKE="
+      },
+      {
+        "streamId": 34,
+        "type": "start",
+        "bytes": "UAEBACIAAAAEkAAAAQAAAAQABQAeAAAA"
+      },
+      {
+        "streamId": 51,
+        "type": "data",
+        "frameSeq": 2,
+        "bytes": "UAECADMAAAAGkAAAAAAAAAIAAAAMAAAAIQA8UTgAQwAuQy4A"
+      },
+      {
+        "streamId": 17,
+        "type": "start",
+        "bytes": "UAEBABEAAAABkAAAAQAAAAIABwAqAAAA"
+      },
+      {
+        "streamId": 34,
+        "type": "data",
+        "frameSeq": 1,
+        "bytes": "UAECACIAAAAEkAAAAQAAAAEAAAAEAAAASEELAA=="
+      },
+      {
+        "streamId": 51,
+        "type": "end",
+        "fragmentIndex": 1,
+        "bytes": "UAEDADMAAAAGkAAAAAAAAAEAAwAqxvtJ"
+      },
+      {
+        "streamId": 17,
+        "type": "end",
+        "fragmentIndex": 2,
+        "bytes": "UAEDABEAAAABkAAAAQAAAAIAAwACAAcA"
+      },
+      {
+        "streamId": 34,
+        "type": "end",
+        "fragmentIndex": 0,
+        "bytes": "UAEDACIAAAAEkAAAAQAAAAAAAwBGndfq"
+      },
+      {
+        "streamId": 51,
+        "type": "start",
+        "bytes": "UAEBADMAAAAHkAAAAQAAAAQABAAYAAAA"
+      },
+      {
+        "streamId": 17,
+        "type": "end",
+        "fragmentIndex": 1,
+        "bytes": "UAEDABEAAAABkAAAAQAAAAEAAwB5eScN"
+      },
+      {
+        "streamId": 34,
+        "type": "end",
+        "fragmentIndex": 1,
+        "bytes": "UAEDACIAAAAEkAAAAQAAAAEAAwD95aHi"
+      },
+      {
+        "streamId": 51,
+        "type": "data",
+        "frameSeq": 0,
+        "bytes": "UAECADMAAAAHkAAAAQAAAAAAAAADAAAAJVgL"
+      },
+      {
+        "streamId": 17,
+        "type": "data",
+        "frameSeq": 0,
+        "bytes": "UAECABEAAAABkAAAAQAAAAAAAAAgAAAARi4AAIsARlM6AC8ASjI3ABsAP1QTAHwARW0mAB8ANm4="
+      },
+      {
+        "streamId": 34,
+        "type": "data",
+        "frameSeq": 2,
+        "bytes": "UAECACIAAAAEkAAAAQAAAAIAAAABAAAAog=="
+      },
+      {
+        "streamId": 51,
+        "type": "end",
+        "fragmentIndex": 2,
+        "bytes": "UAEDADMAAAAHkAAAAQAAAAIAAwAEAAQA"
+      },
+      {
+        "streamId": 17,
+        "type": "data",
+        "frameSeq": 1,
+        "bytes": "UAECABEAAAABkAAAAQAAAAEAAAAKAAAADQCBAERGCQAXAA=="
+      },
+      {
+        "streamId": 34,
+        "type": "data",
+        "frameSeq": 3,
+        "bytes": "UAECACIAAAAEkAAAAQAAAAMAAAABAAAAAA=="
+      },
+      {
+        "streamId": 51,
+        "type": "end",
+        "fragmentIndex": 1,
+        "bytes": "UAEDADMAAAAHkAAAAQAAAAEAAwA8lfmA"
+      },
+      {
+        "streamId": 17,
+        "type": "start",
+        "bytes": "UAEBABEAAAACkAAAAgAAAAQABQAeAAAA"
+      },
+      {
+        "streamId": 34,
+        "type": "data",
+        "frameSeq": 0,
+        "bytes": "UAECACIAAAAEkAAAAQAAAAAAAAAYAAAAUUUbAKYAMnMjADUATTU3AKUAM2UdAKYA"
+      },
+      {
+        "streamId": 51,
+        "type": "data",
+        "frameSeq": 3,
+        "bytes": "UAECADMAAAAHkAAAAQAAAAMAAAAEAAAANgBrAA=="
+      },
+      {
+        "streamId": 17,
+        "type": "data",
+        "frameSeq": 2,
+        "bytes": "UAECABEAAAACkAAAAgAAAAIAAAAFAAAANgAmUyY="
+      },
+      {
+        "streamId": 34,
+        "type": "start",
+        "bytes": "UAEBACIAAAAFkAAAAgAAAAIABAAYAAAA"
+      },
+      {
+        "streamId": 51,
+        "type": "data",
+        "frameSeq": 2,
+        "bytes": "UAECADMAAAAHkAAAAQAAAAIAAAACAAAAM18="
+      },
+      {
+        "streamId": 17,
+        "type": "data",
+        "frameSeq": 1,
+        "bytes": "UAECABEAAAACkAAAAgAAAAEAAAANAAAAAE0AUzswAGQAMkQ8AA=="
+      },
+      {
+        "streamId": 34,
+        "type": "end",
+        "fragmentIndex": 1,
+        "bytes": "UAEDACIAAAAFkAAAAgAAAAEAAwBDsoXc"
+      },
+      {
+        "streamId": 51,
+        "type": "data",
+        "frameSeq": 1,
+        "bytes": "UAECADMAAAAHkAAAAQAAAAEAAAAPAAAAAA4ASUQ1AJYAQXU2AHMA"
+      },
+      {
+        "streamId": 17,
+        "type": "end",
+        "fragmentIndex": 0,
+        "bytes": "UAEDABEAAAACkAAAAgAAAAAAAwA2AN8m"
+      },
+      {
+        "streamId": 34,
+        "type": "data",
+        "frameSeq": 0,
+        "bytes": "UAECACIAAAAFkAAAAgAAAAAAAAAXAAAAQUYNAEoANTsKAKwARz8+AGQAUGgIAG4="
+      },
+      {
+        "streamId": 51,
+        "type": "start",
+        "bytes": "UAEBADMAAAAIkAAAAgAAAAQACQA2AAAA"
+      },
+      {
+        "streamId": 17,
+        "type": "data",
+        "frameSeq": 0,
+        "bytes": "UAECABEAAAACkAAAAgAAAAAAAAAJAAAATl8OAHYAOUMt"
+      },
+      {
+        "streamId": 34,
+        "type": "end",
+        "fragmentIndex": 0,
+        "bytes": "UAEDACIAAAAFkAAAAgAAAAAAAwCiSCy3"
+      },
+      {
+        "streamId": 51,
+        "type": "end",
+        "fragmentIndex": 2,
+        "bytes": "UAEDADMAAAAIkAAAAgAAAAIAAwAEAAkA"
+      },
+      {
+        "streamId": 17,
+        "type": "end",
+        "fragmentIndex": 2,
+        "bytes": "UAEDABEAAAACkAAAAgAAAAIAAwAEAAUA"
+      },
+      {
+        "streamId": 34,
+        "type": "data",
+        "frameSeq": 1,
+        "bytes": "UAECACIAAAAFkAAAAgAAAAEAAAABAAAAAA=="
+      },
+      {
+        "streamId": 51,
+        "type": "data",
+        "frameSeq": 1,
+        "bytes": "UAECADMAAAAIkAAAAgAAAAEAAAAGAAAAaCEARwAq"
+      },
+      {
+        "streamId": 17,
+        "type": "data",
+        "frameSeq": 3,
+        "bytes": "UAECABEAAAACkAAAAgAAAAMAAAADAAAAAEQA"
+      },
+      {
+        "streamId": 34,
+        "type": "end",
+        "fragmentIndex": 2,
+        "bytes": "UAEDACIAAAAEkAAAAQAAAAIAAwAEAAUA"
+      },
+      {
+        "streamId": 51,
+        "type": "end",
+        "fragmentIndex": 1,
+        "bytes": "UAEDADMAAAAIkAAAAgAAAAEAAwB7rDUY"
+      },
+      {
+        "streamId": 17,
+        "type": "end",
+        "fragmentIndex": 0,
+        "bytes": "UAEDABEAAAABkAAAAQAAAAAAAwBPiEq4"
+      },
+      {
+        "streamId": 34,
+        "type": "end",
+        "fragmentIndex": 2,
+        "bytes": "UAEDACIAAAAFkAAAAgAAAAIAAwACAAQA"
+      },
+      {
+        "streamId": 51,
+        "type": "data",
+        "frameSeq": 0,
+        "bytes": "UAECADMAAAAIkAAAAgAAAAAAAAArAAAAMUIHAEoAPX0xALwANV8zADwAT1gOAFkARVIpAJ4AKlImABYAT0IbAIMAQg=="
+      },
+      {
+        "streamId": 17,
+        "type": "end",
+        "fragmentIndex": 1,
+        "bytes": "UAEDABEAAAACkAAAAgAAAAEAAwDZ/rr3"
+      },
+      {
+        "streamId": 51,
+        "type": "data",
+        "frameSeq": 2,
+        "bytes": "UAECADMAAAAIkAAAAgAAAAIAAAABAAAAfA=="
+      },
+      {
+        "streamId": 51,
+        "type": "data",
+        "frameSeq": 3,
+        "bytes": "UAECADMAAAAIkAAAAgAAAAMAAAAEAAAAOwAVAA=="
+      },
+      {
+        "streamId": 51,
+        "type": "end",
+        "fragmentIndex": 0,
+        "bytes": "UAEDADMAAAAHkAAAAQAAAAAAAwAgS8j6"
+      },
+      {
+        "streamId": 51,
+        "type": "end",
+        "fragmentIndex": 0,
+        "bytes": "UAEDADMAAAAIkAAAAgAAAAAAAwA7TT6S"
+      }
+    ]
+  }
+}

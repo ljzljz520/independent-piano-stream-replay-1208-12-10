@@ -20,11 +20,13 @@ import {
   END_FRAGMENT_COUNT,
   FRAME_DATA,
   FRAME_END,
+  FRAME_MARK,
   FRAME_START,
   FrameDecoder,
   ProtocolError,
   TOKEN_BYTES,
   createBodyHasher,
+  decodeDeclaration,
   decodeNotes,
   notesHash,
 } from './protocol.mjs';
@@ -111,6 +113,8 @@ export class LaneAssembler {
     this.released = 0;
     this.droppedStale = 0;
     this.errors = [];
+    // Decoded wrong-beat declarations routed to this lane, in wire order.
+    this.marks = [];
   }
 
   feed(chunk) {
@@ -131,10 +135,14 @@ export class LaneAssembler {
         this.handle(frame, out);
       } catch (err) {
         this.errors.push(err);
-        const take = this.inflight.get(frame.takeSeq >>> 0);
-        if (take !== undefined) {
-          take.flags |= FLAG_FAILED;
-          this.inflight.delete(take.takeSeq);
+        // A bad declaration is reported on its own; it must never tear down the
+        // take it happens to reference.  Only take frames poison an inflight take.
+        if (frame.type !== FRAME_MARK) {
+          const take = this.inflight.get(frame.takeSeq >>> 0);
+          if (take !== undefined) {
+            take.flags |= FLAG_FAILED;
+            this.inflight.delete(take.takeSeq);
+          }
         }
       }
     }
@@ -152,9 +160,20 @@ export class LaneAssembler {
       case FRAME_END:
         this.onEnd(frame, out);
         break;
+      case FRAME_MARK:
+        this.onMark(frame);
+        break;
       default:
         throw new ProtocolError(`unexpected frame type ${frame.type}`, 'BAD_TYPE');
     }
+  }
+
+  onMark(frame) {
+    const decl = decodeDeclaration(frame.payload);
+    if (decl.takeId !== (frame.takeId >>> 0) || decl.takeSeq !== (frame.takeSeq >>> 0)) {
+      throw new ProtocolError('mark routing fields disagree with declaration payload', 'BAD_MARK');
+    }
+    this.marks.push({ streamId: this.streamId, ...decl });
   }
 
   takeFor(frame) {

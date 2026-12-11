@@ -26,10 +26,25 @@ export const FRAME_HEADER_BYTES = 24;
 export const FRAME_START = 1;
 export const FRAME_DATA = 2;
 export const FRAME_END = 3;
+// 错拍声明帧：与取帧共用同一条按琴字节流，载荷是一条编码后的声明记录。
+export const FRAME_MARK = 4;
 
 export const END_FRAGMENT_COUNT = 3;
 export const NOTE_BYTES = 6;
 export const TOKEN_BYTES = 12;
+
+// 错拍声明的拍板状态。只有 CONFIRMED 能进入补练清单；TENTATIVE 是还没拍板
+// 的临时错拍，任何环节都不许下发。
+export const MARK_STATUS_CONFIRMED = 1;
+export const MARK_STATUS_TENTATIVE = 2;
+
+// 声明标志位：bit0 表示该声明本身就是一条全员合练标记。
+export const MARK_FLAG_ENSEMBLE = 1;
+
+// 错拍声明载荷的固定头长度：
+//   u32 markId | u32 takeId | u32 takeSeq | u32 measure |
+//   u16 beat | u8 status | u8 flags | u16 groupKeyLen | 可选 groupKey(UTF-8)
+export const DECL_FIXED_BYTES = 22;
 
 export class ProtocolError extends Error {
   constructor(message, code = 'PROTOCOL') {
@@ -84,14 +99,74 @@ export function makeTakeToken(hasherDigest, totalFrames, noteCount) {
   return token;
 }
 
+export function encodeDeclaration(decl) {
+  const groupKey = decl.groupKey === undefined || decl.groupKey === null
+    ? EMPTY
+    : Buffer.from(String(decl.groupKey), 'utf8');
+  if (groupKey.length > 0xffff) {
+    throw new ProtocolError('declaration groupKey too long', 'BAD_DECLARATION');
+  }
+  const status = decl.status === undefined ? MARK_STATUS_CONFIRMED : decl.status;
+  const buf = Buffer.allocUnsafe(DECL_FIXED_BYTES + groupKey.length);
+  buf.writeUInt32LE(decl.markId >>> 0, 0);
+  buf.writeUInt32LE(decl.takeId >>> 0, 4);
+  buf.writeUInt32LE(decl.takeSeq >>> 0, 8);
+  buf.writeUInt32LE(decl.measure >>> 0, 12);
+  buf.writeUInt16LE(decl.beat >>> 0, 16);
+  buf[18] = status & 0xff;
+  buf[19] = (decl.flags ?? 0) & 0xff;
+  buf.writeUInt16LE(groupKey.length, 20);
+  if (groupKey.length !== 0) groupKey.copy(buf, DECL_FIXED_BYTES);
+  return buf;
+}
+
+export function decodeDeclaration(buf) {
+  if (buf.length < DECL_FIXED_BYTES) {
+    throw new ProtocolError('wrong-beat declaration truncated', 'BAD_DECLARATION');
+  }
+  const groupKeyLen = buf.readUInt16LE(20);
+  if (buf.length !== DECL_FIXED_BYTES + groupKeyLen) {
+    throw new ProtocolError('wrong-beat declaration length mismatch', 'BAD_DECLARATION');
+  }
+  const status = buf[18];
+  if (status !== MARK_STATUS_CONFIRMED && status !== MARK_STATUS_TENTATIVE) {
+    throw new ProtocolError(`unknown wrong-beat status ${status}`, 'BAD_DECLARATION');
+  }
+  return {
+    markId: buf.readUInt32LE(0),
+    takeId: buf.readUInt32LE(4),
+    takeSeq: buf.readUInt32LE(8),
+    measure: buf.readUInt32LE(12),
+    beat: buf.readUInt16LE(16),
+    status,
+    flags: buf[19],
+    groupKey: groupKeyLen === 0
+      ? undefined
+      : buf.toString('utf8', DECL_FIXED_BYTES, DECL_FIXED_BYTES + groupKeyLen),
+  };
+}
+
+// One wrong-beat declaration routed on its piano's byte stream.  The frame
+// header carries the same (streamId, takeId, takeSeq) routing as take frames;
+// the declaration record is the frame payload.
+export function encodeMarkFrame(mark) {
+  return encodeFrame({
+    type: FRAME_MARK,
+    streamId: mark.streamId,
+    takeId: mark.takeId,
+    takeSeq: mark.takeSeq,
+    payload: encodeDeclaration(mark),
+  });
+}
+
 export function encodeFrame(frame) {
   const type = frame.type;
   const payload = frame.payload === undefined ? EMPTY : frame.payload;
-  const isData = type === FRAME_DATA;
-  if (!isData && payload.length !== 0) {
-    throw new ProtocolError('only data frames carry a payload', 'BAD_PAYLOAD');
+  const carriesPayload = type === FRAME_DATA || type === FRAME_MARK;
+  if (!carriesPayload && payload.length !== 0) {
+    throw new ProtocolError('only data/mark frames carry a payload', 'BAD_PAYLOAD');
   }
-  const buf = Buffer.allocUnsafe(FRAME_HEADER_BYTES + (isData ? payload.length : 0));
+  const buf = Buffer.allocUnsafe(FRAME_HEADER_BYTES + (carriesPayload ? payload.length : 0));
   buf[0] = FRAME_MAGIC;
   buf[1] = FRAME_VERSION;
   buf[2] = type;
@@ -107,6 +182,14 @@ export function encodeFrame(frame) {
       break;
     case FRAME_DATA:
       buf.writeUInt16LE(frame.frameSeq, 16);
+      buf.writeUInt16LE(0, 18);
+      buf.writeUInt32LE(payload.length, 20);
+      payload.copy(buf, FRAME_HEADER_BYTES);
+      break;
+    case FRAME_MARK:
+      // a/b are unused for marks; c is the declaration payload length so the
+      // incremental decoder can skip to the next frame boundary.
+      buf.writeUInt16LE(0, 16);
       buf.writeUInt16LE(0, 18);
       buf.writeUInt32LE(payload.length, 20);
       payload.copy(buf, FRAME_HEADER_BYTES);
@@ -178,6 +261,19 @@ export function decodeFrameAt(buf, offset) {
         tokenSlice: c >>> 0,
         bytes: FRAME_HEADER_BYTES,
       };
+    case FRAME_MARK: {
+      if (c === 0 || buf.length - offset < FRAME_HEADER_BYTES + c) {
+        throw new ProtocolError('mark frame truncated', 'TRUNCATED');
+      }
+      return {
+        type,
+        streamId,
+        takeId,
+        takeSeq,
+        payload: buf.subarray(offset + FRAME_HEADER_BYTES, offset + FRAME_HEADER_BYTES + c),
+        bytes: FRAME_HEADER_BYTES + c,
+      };
+    }
     default:
       throw new ProtocolError(`unknown frame type ${type}`, 'BAD_TYPE');
   }
@@ -203,7 +299,7 @@ export class FrameDecoder {
       }
       const type = buf[offset + 2];
       let frameBytes;
-      if (type === FRAME_DATA) {
+      if (type === FRAME_DATA || type === FRAME_MARK) {
         if (buf.length - offset < FRAME_HEADER_BYTES) break;
         frameBytes = FRAME_HEADER_BYTES + buf.readUInt32LE(offset + 20);
       } else {
